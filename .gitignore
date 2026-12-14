@@ -1,0 +1,9 @@
+# ADDED (not in the original starter): keeps generated files and secrets out of git.
+node_modules
+dist
+*.tsbuildinfo
+.env*
+.DS_Store
+# The interview API key lives in your USER settings.json; never commit editor settings.
+.vscode/settings.json
+.claude/settings.local.json
