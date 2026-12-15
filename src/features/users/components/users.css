@@ -1,0 +1,160 @@
+.users {
+  max-width: 960px;
+  margin: 0 auto;
+  outline: none;
+}
+
+.users > h2,
+.user-card h2 {
+  margin: 0 0 16px;
+  font-size: 20px;
+  overflow-wrap: anywhere;
+}
+
+.users-search {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-width: 320px;
+  margin-bottom: 16px;
+}
+
+.users-search input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 12px;
+  font: inherit;
+  color: inherit;
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--color-control-border);
+  border-radius: 6px;
+}
+
+/* WebKit draws an X here, and in this app X means Delete. */
+.users-search input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.users-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 44px;
+  margin-bottom: 8px;
+}
+
+.user-card {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 24px;
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.user-card-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+}
+
+.user-avatar {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 112px;
+  height: 112px;
+  font-size: 36px;
+  color: var(--color-accent);
+  background-color: var(--color-bg-hover);
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+}
+
+.user-card dl {
+  display: grid;
+  flex: 1 1 220px;
+  gap: 8px;
+  min-width: 0;
+  margin: 0;
+}
+
+.user-card dl > div {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 8px;
+}
+
+.user-card dt {
+  font-weight: 600;
+}
+
+.user-card dd {
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.user-actions {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px dashed var(--color-control-border);
+}
+
+.user-actions h3 {
+  margin: 0 0 12px;
+  font-size: 16px;
+}
+
+.user-actions-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.user-actions-buttons .button {
+  min-width: 72px;
+}
+
+.user-form {
+  flex: 1 1 220px;
+  min-width: 0;
+}
+
+.user-form fieldset {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  margin: 12px 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.user-form label {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  font-weight: 600;
+}
+
+.user-form :is(input, select) {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 12px;
+  font: inherit;
+  font-weight: 400;
+  color: inherit;
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--color-control-border);
+  border-radius: 6px;
+}
+
+.user-form-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 4px;
+}

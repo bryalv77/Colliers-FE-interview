@@ -1,13 +1,16 @@
+import { UsersPage } from './features/users'
+import { ToastProvider } from './shared/ui/Toast'
+
 function App() {
   return (
-    <div>
+    <ToastProvider>
       <header className="app-header">
         <h1 className="app-title">User Manager</h1>
       </header>
       <main className="app-content">
-        {/* Add your implementation here */}
+        <UsersPage />
       </main>
-    </div>
+    </ToastProvider>
   )
 }
 
