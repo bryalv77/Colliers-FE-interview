@@ -1,0 +1,25 @@
+.confirm-dialog {
+  width: min(400px, calc(100vw - 32px));
+  padding: 24px;
+  color: inherit;
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.confirm-dialog::backdrop {
+  background-color: hsl(220 15% 15% / 50%);
+}
+
+.confirm-dialog h2 {
+  margin: 0 0 24px;
+  font-size: 18px;
+  overflow-wrap: anywhere;
+}
+
+.confirm-dialog-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
