@@ -1,0 +1,109 @@
+.data-table {
+  overflow-x: auto;
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.data-table table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.data-table th,
+.data-table td {
+  padding: 0;
+  text-align: left;
+  border-right: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.data-table th:last-child,
+.data-table td:last-child {
+  border-right-color: transparent;
+}
+
+.data-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.data-table th {
+  position: relative;
+  white-space: nowrap;
+}
+
+.data-table-sort {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: max-content;
+  min-height: 44px;
+  padding: 0 4px 0 12px;
+  font: inherit;
+  font-weight: 600;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.data-table-handle {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 16px;
+  cursor: col-resize;
+  touch-action: none;
+  user-select: none;
+}
+
+.data-table-handle:hover,
+.data-table-handle:active {
+  border-right: 3px solid var(--color-accent);
+}
+
+.data-table-cell {
+  overflow: hidden;
+  line-height: 44px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Must stay inline: its width is then the full text, even when the cell cuts it off. */
+.data-table-content {
+  padding: 0 12px;
+}
+
+.data-table-empty {
+  padding: 12px;
+}
+
+.data-table-clickable {
+  cursor: pointer;
+}
+
+.data-table-clickable:hover {
+  background-color: var(--color-bg-hover);
+}
+
+.pagination,
+.pagination-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.pagination {
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+.pagination select {
+  min-height: 44px;
+  padding: 0 8px;
+  font: inherit;
+  color: inherit;
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--color-control-border);
+  border-radius: 6px;
+}
